@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+*.db
+*.sqlite
+*.db-shm
+*.db-wal
+.env
+report.html
+
+*.evidence
+case-report-*.json
